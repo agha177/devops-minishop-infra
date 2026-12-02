@@ -29,3 +29,11 @@ output "public_subnet_ids" {
 output "private_subnet_ids" {
   value = module.vpc.private_subnet_ids
 }
+
+output "cluster_role_arn" {
+  value = module.iam.cluster_role_arn
+}
+
+output "node_role_arn" {
+  value = module.iam.node_role_arn
+}
