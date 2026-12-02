@@ -1,0 +1,31 @@
+output "project_name" {
+  description = "MiniShop project name"
+  value       = var.project_name
+}
+
+output "environment" {
+  description = "Infrastructure environment"
+  value       = var.environment
+}
+
+output "name_prefix" {
+  description = "Resource naming prefix"
+  value       = local.name_prefix
+}
+
+output "aws_region" {
+  description = "AWS deployment region"
+  value       = var.aws_region
+}
+
+output "vpc_id" {
+  value = module.vpc.vpc_id
+}
+
+output "public_subnet_ids" {
+  value = module.vpc.public_subnet_ids
+}
+
+output "private_subnet_ids" {
+  value = module.vpc.private_subnet_ids
+}
