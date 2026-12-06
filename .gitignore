@@ -33,3 +33,10 @@ terraform.rc
 # Environment files
 .env
 .env.*
+
+# Local backend configuration
+backend.hcl
+
+# Example configuration files
+!backend.hcl.example
+!terraform.tfvars.example

@@ -14,7 +14,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "terraform_state" {
-  bucket = "minishop-terraform-state-861097501014"
+  bucket = var.bucket_name
 
   tags = {
     Name      = "minishop-terraform-state"
