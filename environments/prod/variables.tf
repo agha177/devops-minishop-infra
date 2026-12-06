@@ -15,3 +15,13 @@ variable "environment" {
   type        = string
   default     = "prod"
 }
+
+variable "admin_principal_arn" {
+  description = "IAM identity authorized to administer EKS"
+  type        = string
+}
+
+variable "admin_cidr" {
+  description = "Public CIDR allowed to access the EKS API"
+  type        = string
+}

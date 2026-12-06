@@ -37,3 +37,19 @@ output "cluster_role_arn" {
 output "node_role_arn" {
   value = module.iam.node_role_arn
 }
+
+output "cluster_name" {
+  value = module.eks.cluster_name
+}
+
+output "cluster_endpoint" {
+  value = module.eks.cluster_endpoint
+}
+
+output "cluster_arn" {
+  value = module.eks.cluster_arn
+}
+
+output "node_group_name" {
+  value = module.eks.node_group_name
+}
