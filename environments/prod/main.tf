@@ -29,3 +29,21 @@ module "eks" {
     module.iam
   ]
 }
+
+module "ebs_csi" {
+  source = "../../modules/ebs-csi"
+
+  name_prefix  = local.name_prefix
+  cluster_name = module.eks.cluster_name
+
+  depends_on = [module.eks]
+}
+
+module "alb_controller" {
+  source = "../../modules/alb-controller"
+
+  name_prefix  = local.name_prefix
+  cluster_name = module.eks.cluster_name
+
+  depends_on = [module.eks]
+}

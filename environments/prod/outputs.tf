@@ -53,3 +53,11 @@ output "cluster_arn" {
 output "node_group_name" {
   value = module.eks.node_group_name
 }
+
+output "ebs_csi_role_arn" {
+  value = module.ebs_csi.ebs_csi_role_arn
+}
+
+output "alb_controller_role_arn" {
+  value = module.alb_controller.alb_controller_role_arn
+}

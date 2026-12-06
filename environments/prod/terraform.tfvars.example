@@ -1,0 +1,7 @@
+aws_region   = "us-east-1"
+project_name = "minishop"
+environment  = "prod"
+
+admin_principal_arn = "arn:aws:iam::123456789012:user/admin"
+admin_cidr          = "203.0.113.10/32"
+
